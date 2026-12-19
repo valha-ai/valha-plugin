@@ -1,6 +1,6 @@
 {
   "name": "valha",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Create and edit private Valha pages, reuse trusted knowledge, and find Playbooks when requested.",
   "author": {
     "name": "Valha",
@@ -99,7 +99,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Valha 0.6.2 supports editing pages shared by link, including their sections, illustrations, and Canvas state. Readers see updates through the existing share link. Share, publish, and edit public pages in the Valha app.",
+        "release_notes": "Valha 0.6.3 helps readers find key results, evidence, and next steps in reports. When you request a separate version, Valha creates a new page and leaves the original unchanged.",
         "translations": {
           "fr-FR": {
             "description": "Transformez les résultats utiles de vos travaux avec l’IA en pages Valha claires, faciles à lire et à réutiliser. Retrouvez des connaissances fiables dans les pages auxquelles vous avez accès. Quand vous demandez un Playbook Valha, consultez cette méthode réutilisable et appliquez-la seulement après l’avoir choisie. Vous décidez quand créer et partager une page."

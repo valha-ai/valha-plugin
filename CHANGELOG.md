@@ -2,6 +2,12 @@
 
 All notable public beta plugin contract changes are documented here.
 
+## 0.6.3 (2026-12-19)
+
+- The save skill checks report structure, evidence, and next steps before writing.
+  When browser access permits, it reviews the saved layout on laptop and large screens.
+- Explicit requests for a separate version create a new page and preserve the original.
+
 ## 0.6.2 (2026-11-19)
 
 - Edit the content, illustrations, or Canvas state of a page shared by link.

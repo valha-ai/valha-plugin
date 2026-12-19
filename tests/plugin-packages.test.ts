@@ -117,6 +117,19 @@ test("released Playbook and save guidance remains deliberate", () => {
   expect(save).toContain("does not authorize page creation or publication");
 });
 
+test("the save skill checks the reading path before writing and keeps variants separate", () => {
+  const save = read(production, "skills/save-valha-work/SKILL.md");
+  expect(save).toContain("Before writing a report");
+  expect(save).toContain("first 5 seconds");
+  expect(save).toContain("30 seconds");
+  expect(save).toContain("headings alone");
+  expect(save).toContain("next action");
+  expect(save).toContain("leave the original untouched");
+  expect(save).toContain("three consecutive paragraphs");
+  expect(save).toContain("Accordion starts expanded");
+  expect(save).toContain("whole report on laptop and large screen");
+});
+
 test("save guidance supports link-shared edits and keeps sharing in the app", () => {
   const save = read(production, "skills/save-valha-work/SKILL.md");
   const knowledge = read(production, "skills/use-valha-knowledge/SKILL.md");

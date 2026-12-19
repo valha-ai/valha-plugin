@@ -16,11 +16,26 @@ Do not search Playbooks as a prerequisite to page authoring. Search only when th
 3. Shape the finished outcome into a reader-first artifact: lead with the conclusion or decision, keep the evidence needed to trust it, and end with concrete next steps when relevant.
 4. Before the first page-content create or edit in this task, call `get_authoring_help` with `topic=guidelines`. Reuse the result for later edits in the same task; reload after a contract error. A title-only rename does not need authoring help.
 5. Before creating or changing `section.render`, call `get_authoring_help` with `topic=components` and `names` for the components you intend to use. Request more names if the composition changes; omit `names` only when the full catalog is genuinely needed. Call `topic=design` before using `<Custom>`, or for detailed layout or specialized component guidance when the essential rules are insufficient. Call `topic=canvas` only when the requested outcome genuinely needs custom interactivity.
-6. Use the narrowest tool for the requested save or edit. New pages start private. Private pages and pages shared by link support MCP content edits.
+6. Before writing a report, run the reading check below. Use the narrowest tool for the requested save or edit. New pages start private. Private pages and pages shared by link support MCP content edits.
 7. After creating or changing a Canvas, when a browser is available, open the resulting page and verify that the interactive frame renders and its controls respond. MCP acceptance does not prove runtime health.
 8. Return the page title, its visibility, the members-only `appUrl` the write returned (always after creating a page; it opens the page in Valha and publishes nothing), any `url` or `shareUrl`, revision, and a concise account of what changed.
 
+## Reading check
+
+Use these as editing prompts, not measured reading times. Apply them to the requested scope only. Keep the check out of the saved page.
+
+- In the first 5 seconds, can a reader tell what matters and why from the title and opening?
+- In 30 seconds, can they find the decisive evidence and its limits? For a comparison, put the differences before the method.
+- Can they find a specific answer from the headings alone? Split paragraphs where the idea changes.
+- If a decision is needed, can they identify the next action and how to verify it? Keep proposals distinct from observed results.
+- Review three consecutive paragraphs for repetition. Use a matrix for differences, a diagram for handoffs and a short example for an abstract rule. Keep the decision, material limits and next action visible.
+- For long reports, try 800–1,000 visible words as an editing target only. Preserve evidence and full protocols in labelled tabs or linked appendices. Accordion starts expanded. Check what readers see by default.
+
+After saving a report, when browser access permits, inspect overlapping screenshots of the whole report on laptop and large screen, including the middle and end. Check hierarchy, text density, overflow and diagrams. Open optional details and check that supporting evidence remains reachable. Recheck affected screens after authorized corrections. Keep private captures local and report any unverified views.
+
 ## Create a page
+
+- When the user explicitly asks for a separate version, load the source with `get_page`, use `create_page` for the variant and leave the original untouched. Preserve relevant sources, qualifications and context. Do not copy document identifiers or live bindings into a new page.
 
 - Save new work directly: no duplicate search or full workspace scan is required. Similar content may coexist. Omit `parentPageId` and save at the workspace root unless the user names a parent page (resolve it if needed) or asks for a folder, dossier, or section.
 - Valha has no separate folder object: a folder is a parent page. For a folder request, create a short parent page titled for the topic, then create each child page with that page's id as `parentPageId`. Do not invent a hierarchy the user did not ask for.
